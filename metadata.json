@@ -1,0 +1,6 @@
+{
+  "name": "Formulary",
+  "description": "Independent editorial publication covering the pharmaceutical industry, drug discovery, biotechnology, clinical trials, research science, and AI in healthcare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
